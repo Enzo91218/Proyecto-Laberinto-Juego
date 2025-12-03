@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Laberinto</title>
+</head>
+<body>
+   
+    <h1>Laberinto</h1>
+   
+    <h2>DIFICULTAD</h2>
+    <form>
+            <label for="dificultad">Dificultad:</label>
+            <select id="dificultad" name="dificultad">
+            <option value="FACIL">FACIL</option>
+            <option value="NORMAL">NORMAL</option>
+            <option value="DIFICIL">DIFICIL</option>
+            
+        </select>
+        <button type="button" onclick="asignarDificultad()">Confirmar</button>
+        <p id="resultado1"></p>
+    </form>
+    
+
+    <div id="overlay">
+        <div id="ganaste-box">¡GANASTE!</div>
+      </div>
+      <div id="overlay12">
+        <div id="perdiste">¡PERDISTE!</div>
+      </div>
+      
+
+    <div class="wrapper">
+        
+         <!-- Área de controles -->
+         <div class="controls">
+            
+            <p id="pregunta"></p>
+            <input type="number" id="respuesta" placeholder="Escribe tu respuesta">
+            <button onclick="verificarRespuesta()">Verificar</button>
+            <p id="resultado"></p>
+            <p id="salidaValor"></p>
+            <p id="ganados"></p>
+            <p id="vidas"></p>
+        </div>
+        <!-- Contenedor del laberinto -->
+        <div class="container">
+          
+            <div id="laberinto"></div>
+            
+
+        </div>
+
+       
+    </div>
+    <script src="script.js"></script>
+</body>

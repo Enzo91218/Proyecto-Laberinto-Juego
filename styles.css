@@ -1,0 +1,277 @@
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #000000;
+}
+#overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.9); 
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+#ganaste-box {
+    color: white;
+    font-size: 3rem;
+    text-align: center;
+    background: linear-gradient(45deg, #32cd32, #228b22); 
+    padding: 30px 50px;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(0, 255, 0, 0.7), 0 0 30px rgba(0, 255, 0, 0.5);
+    border: 3px solid rgba(255, 255, 255, 0.7);
+    animation: glowEffect 1.5s infinite alternate, fadeInScale 0.7s ease-in-out forwards;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.8);
+}
+@keyframes glowEffect {
+    0% {
+        box-shadow: 0 0 20px rgba(0, 255, 0, 0.7), 0 0 40px rgba(0, 255, 0, 0.5);
+    }
+    100% {
+        box-shadow: 0 0 30px rgba(0, 255, 0, 1), 0 0 50px rgba(0, 255, 0, 0.8);
+    }
+}
+@keyframes fadeInScale {
+    0% {
+        opacity: 0;
+        transform: scale(0.5) rotate(-10deg);
+    }
+    100% {
+        opacity: 1;
+        transform: scale(1) rotate(0deg);
+    }
+}
+#overlay12 {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.9); 
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+
+#perdiste {
+    color: white;
+    font-size: 3rem;
+    text-align: center;
+    background: linear-gradient(45deg, #e72c0a, #d8290a); 
+    padding: 30px 50px;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(255, 51, 0, 0.952), 0 0 30px rgba(243, 52, 18, 0.5);
+    border: 3px solid rgba(255, 255, 255, 0.7);
+    animation: glowEffect 1.5s infinite alternate, fadeInScale 0.7s ease-in-out forwards;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.8);
+}
+
+
+@keyframes glowEffect {
+    0% {
+        box-shadow: 0 0 20px rgba(255, 81, 0, 0.7), 0 0 40px rgba(238, 67, 15, 0.5);
+    }
+    100% {
+        box-shadow: 0 0 30px rgb(255, 37, 8), 0 0 50px rgba(228, 21, 6, 0.8);
+    }
+}
+
+/* Animación de entrada */
+@keyframes fadeInScale {
+    0% {
+        opacity: 0;
+        transform: scale(0.5) rotate(-10deg);
+    }
+    100% {
+        opacity: 1;
+        transform: scale(1) rotate(0deg);
+    }
+}
+h1 {
+    text-align: center;
+    margin: 40px 0;
+    color: #f5f1f1;
+}
+h2 {
+    text-align: center;
+    margin: 40px 0;
+    color: #f5f1f1;
+}
+#resultado1 {
+    text-align: center;
+    margin: 10px 0;
+    font-size: 16px;
+    color: #f5f5f5;
+}
+
+
+
+.wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    max-width: 2000px;
+    margin: 40px 0;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    overflow: hidden;
+    width: 1920px;
+    height: 1080px;
+    position: relative;
+   
+    
+}
+
+#laberinto {
+    display: grid;
+    grid-template-columns: repeat(40, 30px); 
+    grid-template-rows: repeat(40, 30px);
+    position: absolute;
+    transition: transform 0.2s ease-out;
+}
+
+.celda {
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px; 
+}
+
+.pared {
+    background-image: url(enemigo_1_x8_flappy_jet_459705.gif);
+    background-size: cover;
+    background-position: center;
+}
+.pared1 {
+    background-image: url(Enemigo_2_Ataque_flappy_jet_x5_459710.gif);
+    background-size: cover;
+    background-position: center;
+}
+.pared2 {
+    background-image: url(d381f8daaa5cf7f0a11e74a4b9da64e1.gif);
+    background-size: cover;
+    background-position: center;
+}
+
+.camino {
+    background-image: url(https://img.freepik.com/fotos-premium/piso-ladrillo-rustico-fondo_499484-1300.jpg);
+    background-size: cover;
+    background-position: center;
+    
+}
+.camino1 {
+    background-image: url(pixel-art-stones-seamless-texture-260nw-1674347002.jpg);
+    background-size: cover;
+    background-position: center;
+    
+}
+.camino2 {
+    background-image: url(dungeon-texture-tile-pattern-pixel-260nw-2431029789.jpg);
+    background-size: cover;
+    background-position: center;
+    
+}
+
+.salida {
+    background-color: green;
+}
+
+.salida1 {
+    background-color: rgb(12, 19, 12);
+}
+
+.salida2 {
+    background-color: rgb(221, 190, 15);
+}
+
+.jugador {
+    background-image: url(Protagonista_caminando_abajo_x5_459594.gif);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-blend-mode: multiply;
+}
+
+
+.controls {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    width: 500px;
+}
+
+#vidas {
+    font-size: 3rem; /* Tamaño del número */
+    font-weight: bold; /* Negrita */
+    color: #ffffff; /* Color del texto */
+    background: linear-gradient(45deg, #ff6f61, #ff8f00); /* Fondo con degradado */
+    border-radius: 10px; /* Bordes redondeados */
+    padding: 20px 40px; /* Espaciado interno */
+    text-align: center; /* Centrar el texto */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Sombra para profundidad */
+    display: inline-block; /* Asegurar que solo ocupe el espacio necesario */
+    transition: transform 0.2s ease-in-out, background 0.5s ease; /* Transiciones para efectos */
+  }
+  
+  /* Efecto al hacer hover */
+  #vidas:hover {
+    transform: scale(1.1); /* Aumenta el tamaño ligeramente */
+    background: linear-gradient(45deg, #ff8f00, #ff6f61); /* Invierte el degradado */
+  }
+  
+  /* Estilo adicional para darle más animación al número */
+  @keyframes contar {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.2); }
+    100% { transform: scale(1); }
+  }
+  
+  /* Agrega un parpadeo al cambiar el número */
+  #vidas.actualizado {
+    animation: contar 0.3s ease-in-out;
+  }
+#pregunta, #resultado, #salidaValor  {
+    text-align: center;
+    margin: 10px 0;
+    font-size: 16px;
+    color: #f5f5f5;
+}
+
+#respuesta {
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+}
+
+button {
+    padding: 10px 15px;
+    font-size: 16px;
+    cursor: pointer;
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
